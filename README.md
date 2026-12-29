@@ -1,40 +1,77 @@
-Baraka Fidel | Cybersecurity Portfolio
-I've completed my Certificate IV in Cyber Security (22603VIC) at North Metropolitan TAFE, Perth. This repo shows what I learned by building and investigating things hands-on, with screenshots, evidence and the reasoning behind my choices.
+<!-- readme-templates:project -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-hero-dark.svg">
+  <img alt="Portfolio: Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security. A rocket launch drawn like a long-exposure photograph, its trail curving over water. First command: git clone https://github.com/BarakaFidel/Portfolio.git" src="./assets/liftoff-hero-light.svg" width="100%">
+</picture>
+</p>
 
-I'm looking for an entry-level role in a SOC, IT security or small-business IT support.
+<p align="center"><b>Portfolio</b> · Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security.</p>
 
-What I can do
-Area	What I've done
-Area	What I've done
-Security monitoring	Investigated three incidents and covered three monitoring shifts in Microsoft Sentinel and Defender, with 40+ KQL queries
-Incident response	Built timelines, mapped activity to MITRE ATT&CK, wrote reports with ratings, indicators and recommended containment
-Systems administration	Built a Windows Server 2022 domain with Active Directory, DNS, Group Policy, a print server and tested backups
-Cloud security	Designed a two-tier Azure network with NSG isolation and least-privilege access in Entra ID
-Network security	Built two pfSense firewalls with IPsec and OpenVPN, monitored with SNMP and syslog in Observium, and scanned them with nmap
-Awareness and training	Analysed a phishing simulation and designed security awareness training for the two highest-risk teams
-Projects
+```bash
+git clone https://github.com/BarakaFidel/Portfolio.git
+```
 
-01 SOC incident investigations | PDF
+<p align="center"><a href="#project-overview">Project overview</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#features">Features</a> · <a href="#technologies-used">Technologies used</a> · <a href="#project-structure">Project structure</a> · <a href="#contributing">Contributing</a></p>
 
-02 Windows Server and Azure | PDF
+## Project overview
 
-03 Firewall and VPN | PDF
+Hands-on cyber security portfolio by Baraka Fidel, a Certificate IV in Cyber Security graduate (22603VIC, North Metropolitan TAFE, Perth). It has three projects: SOC incident investigations in Microsoft Sentinel and Defender using KQL, a Windows Server and Azure lab, and a pfSense firewall and VPN lab. All work was done in virtual training environments. Each folder has write-ups, evidence and my reasoning, including what I could and couldn't prove.
 
-Qualifications and certificates
-Certificate IV in Cyber Security (22603VIC), North Metropolitan TAFE, completed December 2026
+## Installation
 
-Forage job simulations: Deloitte Cyber, Mastercard Cybersecurity, Datacom Cyber Security Operations
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-plan-dark.svg">
+  <img alt="The flight plan for installing: Clone (Get the code)." src="./assets/liftoff-plan-light.svg" width="100%">
+</picture>
+</p>
 
-Tools
-Microsoft Sentinel, Defender for Endpoint, KQL, Windows Server 2022, Active Directory, Azure, Entra ID, pfSense, OpenVPN, IPsec, Observium, Kali Linux, nmap, VMware.
+Nothing to install. This is a documentation portfolio. Open any project folder and start with its README.
 
-How I work
-I separate what I saw from what I guessed, I write down what I couldn't prove, and I recommend actions without acting on them. Each project ends with what I would do differently.
+## Usage
 
-What's next
-I'm studying ISO 27001 and building more detection-engineering projects with KQL. I'm interested in SOC analyst, IT security and small-business security consulting roles.
+Start with 01-soc-kql-investigations if you're hiring for a SOC role. Each folder has its own README that summarises the project, then links to the full reports.
 
-Contact
-LinkedIn: linkedin.com/in/baraka-fidel-6a9374314 | Perth, Western Australia
+## Features
 
-All labs ran in virtual or training environments. No real client data is included.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-payload-dark.svg">
+  <img alt="Features on cards: Three incident investigations (355, 346, 323) and monitoring shift reports, 40+ KQL queries, Active Directory, DNS, Group Policy, backups and restores, IPsec and OpenVPN tunnels, SNMP and syslog monitoring, nmap scans." src="./assets/liftoff-payload-light.svg" width="100%">
+</picture>
+</p>
+
+- Three incident investigations (355, 346, 323) and monitoring shift reports
+- 40+ KQL queries
+- Active Directory, DNS, Group Policy, backups and restores
+- IPsec and OpenVPN tunnels, SNMP and syslog monitoring, nmap scans
+
+## Technologies used
+
+- Microsoft Sentinel, Microsoft Defender, KQL, Windows Server, Active Directory, DNS, Group Policy, Azure (VNets, NSGs, Entra ID), pfSense, IPsec, OpenVPN, Observium (SNMP and syslog), nmap, Kali Linux
+
+## Project structure
+
+01-soc-kql-investigations/   SOC incident reports, shift reports and KQL queries
+
+windows-server-azure/        AD DS, DNS, GPO, print server, backups, Azure network lab
+
+firewall-vpn/                pfSense, IPsec and OpenVPN, Observium, nmap
+
+## Contributing
+
+This is a personal portfolio, so I'm not accepting contributions. Feedback is welcome by message.
+
+**Privacy note:** all labs ran in virtual environments. Usernames and identifiers in screenshots are lab accounts or have been redacted.
+
+**Contact:** [www.linkedin.com/in/
+baraka-fidel-6a9374314
+] | [fidel.baraka12@gmail.com]
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-orbit-dark.svg">
+  <img alt="Now go build something." src="./assets/liftoff-orbit-light.svg" width="100%">
+</picture>
+</p>
