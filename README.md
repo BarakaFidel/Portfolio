@@ -13,6 +13,7 @@ Cloud security	Designed a two-tier Azure network with NSG isolation and least-pr
 Network security	Built two pfSense firewalls with IPsec and OpenVPN, monitored with SNMP and syslog in Observium, and scanned them with nmap
 Awareness and training	Analysed a phishing simulation and designed security awareness training for the two highest-risk teams
 Projects
+
 01 SOC incident investigations | PDF
 
 02 Windows Server and Azure | PDF
