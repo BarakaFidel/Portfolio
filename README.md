@@ -2,11 +2,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-hero-dark.svg">
-  <img alt="Portfolio: Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security. A rocket launch drawn like a long-exposure photograph, its trail curving over water. First command: git clone https://github.com/BarakaFidel/Portfolio.git" src="./assets/liftoff-hero-light.svg" width="100%">
+  <img alt="Portfolio: Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, Azure virtual networking, VMs and App Service, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security. A rocket launch drawn like a long-exposure photograph, its trail curving over water. First command: git clone https://github.com/BarakaFidel/Portfolio.git" src="./assets/liftoff-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Portfolio</b> · Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security.</p>
+<p align="center"><b>Portfolio</b> · Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, Azure virtual networking, VMs and App Service, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security.</p>
 
 ```bash
 git clone https://github.com/BarakaFidel/Portfolio.git
@@ -16,7 +16,7 @@ git clone https://github.com/BarakaFidel/Portfolio.git
 
 ## Project overview
 
-Hands-on cyber security portfolio by Baraka Fidel, a Certificate IV in Cyber Security graduate (22603VIC, North Metropolitan TAFE, Perth). It has three projects: SOC incident investigations in Microsoft Sentinel and Defender using KQL, a Windows Server and Azure lab, and a pfSense firewall and VPN lab. All work was done in virtual training environments. Each folder has write-ups, evidence and my reasoning, including what I could and couldn't prove.
+Hands-on cyber security portfolio by Baraka Fidel, a Certificate IV in Cyber Security graduate (22603VIC, North Metropolitan TAFE, Perth). It has four projects: SOC incident investigations in Microsoft Sentinel and Defender using KQL, a Windows Server and Azure lab, a pfSense firewall and VPN lab, and a set of Azure administration labs (AZ-104 aligned) covering virtual networking, virtual machines and App Service. All work was done in virtual training environments. Each folder has write-ups, evidence and my reasoning, including what I could and couldn't prove.
 
 ## Installation
 
@@ -38,18 +38,22 @@ Start with 01-soc-kql-investigations if you're hiring for a SOC role. Each folde
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/liftoff-payload-dark.svg">
-  <img alt="Features on cards: Three incident investigations (355, 346, 323) and monitoring shift reports, 40+ KQL queries, Active Directory, DNS, Group Policy, backups and restores, IPsec and OpenVPN tunnels, SNMP and syslog monitoring, nmap scans." src="./assets/liftoff-payload-light.svg" width="100%">
+  <img alt="Features on cards: Three incident investigations (355, 346, 323) and monitoring shift reports, 40+ KQL queries, Active Directory, DNS, Group Policy, backups and restores, Windows Server performance monitoring and event forwarding, Azure VNets, NSG and ASG rules, ARM templates, VM scale sets, App Service deployment slots, IPsec and OpenVPN tunnels, SNMP and syslog monitoring, nmap scans." src="./assets/liftoff-payload-light.svg" width="100%">
 </picture>
 </p>
 
 - Three incident investigations (355, 346, 323) and monitoring shift reports
 - 40+ KQL queries
 - Active Directory, DNS, Group Policy, backups and restores
+- Windows Server 2022 monitoring: Performance Monitor, counter logs, CPU alerts, and event log forwarding
+- Azure virtual networking: VNets, subnets, NSG and ASG rules, ARM template deployment, public and private DNS
+- Azure compute: zone-resilient VMs, VM scale sets with autoscale, PowerShell and CLI deployment
+- Azure App Service: web app deployment, staging slots, slot swap, autoscale and load testing
 - IPsec and OpenVPN tunnels, SNMP and syslog monitoring, nmap scans
 
 ## Technologies used
 
-- Microsoft Sentinel, Microsoft Defender, KQL, Windows Server, Active Directory, DNS, Group Policy, Azure (VNets, NSGs, Entra ID), pfSense, IPsec, OpenVPN, Observium (SNMP and syslog), nmap, Kali Linux
+- Microsoft Sentinel, Microsoft Defender, KQL, Windows Server, Active Directory, DNS, Group Policy, Performance Monitor, Event Viewer, Azure (VNets, NSGs, ASGs, ARM templates, VMs, VM Scale Sets, App Service, Azure DNS, Cloud Shell, PowerShell, Azure CLI, Entra ID), pfSense, IPsec, OpenVPN, Observium (SNMP and syslog), nmap, Kali Linux
 
 ## Project structure
 
@@ -59,15 +63,15 @@ windows-server-azure/        AD DS, DNS, GPO, print server, backups, Azure netwo
 
 firewall-vpn/                pfSense, IPsec and OpenVPN, Observium, nmap
 
+azure-admin-labs/            Azure virtual networking, VMs, App Service, and Windows Server monitoring
+
 ## Contributing
 
 This is a personal portfolio, so I'm not accepting contributions. Feedback is welcome by message.
 
 **Privacy note:** all labs ran in virtual environments. Usernames and identifiers in screenshots are lab accounts or have been redacted.
 
-**Contact:** [www.linkedin.com/in/
-baraka-fidel-6a9374314
-] | [fidel.baraka12@gmail.com]
+**Contact:** [www.linkedin.com/in/baraka-fidel-6a9374314](https://www.linkedin.com/in/baraka-fidel-6a9374314) | [fidel.baraka12@gmail.com](mailto:fidel.baraka12@gmail.com)
 
 <p align="center">
 <picture>
