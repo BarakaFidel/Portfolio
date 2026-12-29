@@ -57,13 +57,19 @@ Start with 01-soc-kql-investigations if you're hiring for a SOC role. Each folde
 
 ## Project structure
 
-01-soc-kql-investigations/   SOC incident reports, shift reports and KQL queries
+01-soc-kql-investigations/       SOC incident reports, shift reports and KQL queries
 
-windows-server-azure/        AD DS, DNS, GPO, print server, backups, Azure network lab
+windows-server-azure/            AD DS, DNS, GPO, print server, backups, Azure network lab
 
-firewall-vpn/                pfSense, IPsec and OpenVPN, Observium, nmap
+firewall-vpn/                    pfSense, IPsec and OpenVPN, Observium, nmap
 
-azure-admin-labs/            Azure virtual networking, VMs, App Service, and Windows Server monitoring
+azure-virtual-networking/        VNets, subnets, NSG and ASG rules, ARM templates, public and private DNS
+
+azure-manage-vms/                Availability zones, VM scale sets, autoscale, PowerShell and CLI
+
+azure-app-service/               Web app, staging slots, slot swap, autoscale, load testing
+
+windows-server-monitoring/       Performance Monitor, counter logs, CPU alerts, event log forwarding
 
 ## Contributing
 
